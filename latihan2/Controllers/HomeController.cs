@@ -15,6 +15,11 @@ namespace latihan2.Controllers
             
             return View();
         }
+        public ActionResult Data()
+        {
+            
+            return View();
+        }
 
         public ActionResult About()
         {

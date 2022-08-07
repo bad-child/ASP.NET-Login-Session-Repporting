@@ -32,21 +32,9 @@ namespace latihan2.Controllers
                 {
                     Session["id"] = userDetails.id;
                     Session["username"] = userDetails.username;
-                    //return RedirectToAction("Index", "Home");
-
-                    if(userDetails.username == "owner")
-                    {
-
-                        
-                        return RedirectToAction("namaklien2", "Reports");
-                    }
-                    else
-                    {
-                        return RedirectToAction("Contact", "Home");
-                    }
+                    return RedirectToAction("Data", "Home");
                 }
             }
-
         }
 
         public ActionResult Logout()

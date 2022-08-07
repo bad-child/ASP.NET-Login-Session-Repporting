@@ -68,7 +68,5 @@ namespace latihan2.Controllers
             ViewBag.ReportViewer = viewer;
             return View("Index");
         }
-
-
     }
 }

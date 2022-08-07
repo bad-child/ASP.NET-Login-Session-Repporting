@@ -1,0 +1,37 @@
+﻿
+@{
+    if (Session["id"] == null)
+    {
+        Response.Redirect("~/Login/Index");
+    }
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Index</title>
+    <script src="https://code.jquery.com/jquery-3.5.0.js"></script>
+</head>
+<body>
+    <div>
+        <h1>Dashboard!</h1>
+        <h3> Username: @Session["username"].ToString() </h3>
+
+        <div class="row">
+            @using (Html.BeginForm("namaklien", "Reports", FormMethod.Post))
+            {
+                <div class="form-group">
+                    <label for="namaklien">Nama Klien</label>
+                    <input type="text" class="form-control" id="namaklien" name="namaklien" value="@Session["username"].ToString()" />
+                </div>
+                <button id="userparam" type="submit" class="btn btn-primary">Search</button>
+            }
+        </div>
+    </div>
+    <script>jQuery(function () {
+            jQuery('#userparam').click();
+        });</script>
+</body>
+</html>

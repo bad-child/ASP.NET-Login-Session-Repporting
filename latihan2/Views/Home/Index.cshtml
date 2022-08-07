@@ -1,9 +1,6 @@
 ﻿
 @{
-    if (Session["id"] == null)
-    {
-        Response.Redirect("~/Login/Index");
-    }
+
 }
 
 <!DOCTYPE html>
@@ -12,12 +9,9 @@
 <head>
     <meta name="viewport" content="width=device-width" />
     <title>Index</title>
+    <script src="https://code.jquery.com/jquery-3.5.0.js"></script>
 </head>
 <body>
-    <div>
-        <h1>Dashboard!</h1>
-        <h3> Username: @Session["username"].ToString() </h3>
-
         <div class="row">
             @using (Html.BeginForm("namaklien", "Reports", FormMethod.Post))
             {
@@ -28,7 +22,6 @@
                 <button type="submit" class="btn btn-primary">Search</button>
             }
         </div>
-    </div>
-    
+
 </body>
 </html>
