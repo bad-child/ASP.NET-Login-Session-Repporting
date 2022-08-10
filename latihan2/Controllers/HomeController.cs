@@ -1,10 +1,4 @@
-﻿using Microsoft.Reporting.WebForms;
-using System;
-using System.Collections.Generic;
-using System.Configuration;
-using System.Linq;
-using System.Web;
-using System.Web.Mvc;
+﻿using System.Web.Mvc;
 
 namespace latihan2.Controllers
 {
@@ -12,12 +6,10 @@ namespace latihan2.Controllers
     {
         public ActionResult Index()
         {
-            
             return View();
         }
         public ActionResult Data()
         {
-            
             return View();
         }
 
